@@ -414,3 +414,29 @@ th[scope="row"]{font-family:var(--sans);font-weight:500;font-size:.98rem;letter-
 .newsletter [role="status"]{max-width:560px;margin-top:var(--s3)}
 .newsletter button:disabled{opacity:.6;cursor:wait}
 @media(max-width:540px){.newsletter .inline-form{flex-direction:column}.newsletter .inline-form .field{flex:auto}.newsletter .inline-form .btn{align-self:stretch}}
+
+/* SZOSS recap, using the shared dark theme and reading grid. */
+.szoss-recap-head{padding-bottom:var(--s6)}
+.szoss-recap-head h1{max-width:23ch;margin-bottom:var(--s4);text-transform:none}
+.szoss-recap-date{margin-bottom:var(--s3)}
+.szoss-recap-lead-photo{max-width:860px}
+.szoss-recap-demos{display:grid;grid-template-columns:minmax(0,470fr) minmax(0,684fr);gap:var(--s5);align-items:start;margin-top:var(--s5)}
+.szoss-recap .szoss-recap-demos figure{margin-top:0}
+.szoss-recap figure img{width:100%;border-radius:4px}
+.szoss-recap figcaption{margin-top:var(--s2);color:var(--text-dim);font-size:.87rem}
+.szoss-recap figure.inline{margin-top:var(--s5)}
+.szoss-recap-section{margin-top:var(--s7);padding-block:var(--s6) 0}
+.szoss-recap-section h2,.szoss-recap-section h3{text-transform:none;text-wrap:pretty}
+.szoss-recap .talks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6)}
+.szoss-recap .talk h3{margin-top:var(--s3)}
+.szoss-recap .jump{display:inline-block;margin-top:var(--s2)}
+.szoss-recap .video{position:relative;display:block;overflow:hidden;aspect-ratio:16/9;border:1px solid var(--hair);border-radius:4px}
+.szoss-recap .video img{width:100%;height:100%}
+.szoss-recap .play{position:absolute;right:var(--s2);bottom:var(--s2);background:var(--ink-2);border:1px solid var(--hair);border-radius:4px;padding:var(--s1) var(--s2);color:#fff;font-size:.82rem}
+.szoss-recap .video:hover .play,.szoss-recap .video:focus-visible .play{background:var(--orange);color:var(--ink-2)}
+.szoss-recap-foot{margin-top:var(--s7);padding-block:var(--s5) var(--s8);border-top:1px solid var(--hair)}
+.szoss-recap-foot a{display:inline-block;margin-top:var(--s3);margin-right:var(--s4)}
+@media(max-width:640px){
+  .szoss-recap .talks,.szoss-recap-demos{grid-template-columns:1fr;gap:var(--s5)}
+  .szoss-recap-section{margin-top:var(--s6);padding-top:var(--s5)}
+}
