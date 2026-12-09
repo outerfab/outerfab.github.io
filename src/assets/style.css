@@ -440,3 +440,5 @@ th[scope="row"]{font-family:var(--sans);font-weight:500;font-size:.98rem;letter-
   .szoss-recap .talks,.szoss-recap-demos{grid-template-columns:1fr;gap:var(--s5)}
   .szoss-recap-section{margin-top:var(--s6);padding-top:var(--s5)}
 }
+.szoss-recap-channel{margin-top:var(--s5)}
+.szoss-recap-section h2 [lang=zh-Hans]{display:block;margin-top:var(--s1);font-size:.6em;color:var(--text-dim)}
