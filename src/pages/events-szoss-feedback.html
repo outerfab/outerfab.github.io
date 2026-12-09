@@ -1,0 +1,144 @@
+---
+title: SZOSS feedback | Outerfab
+name: SZOSS feedback
+description: Tell us what you thought of the first Shenzhen Open Source Silicon Meetup and help shape the next one. It takes about 3 minutes.
+path: /events/szoss/feedback/
+updated: 2026-12-09
+theme: dark
+event: true
+noindex: true
+---
+<div class="szoss">
+<figure class="fb-hero"><img src="/assets/szoss/feedback-audience.webp" width="1600" height="1066" fetchpriority="high" alt="The SZOSS audience at Chaihuo watching Biwei Xie present open-source EDA and IP for a game console chip"></figure>
+<section class="event-section wrap fb-wrap" aria-labelledby="fb-title">
+<div class="section-heading"><h1 id="fb-title">SZOSS feedback</h1><p lang="zh-Hans">SZOSS 活动反馈</p>
+<p>Thank you for registering for the first Shenzhen Open Source Silicon Meetup. We're planning the next one now, and your answers will shape the topics, format, timing and language. It takes about 3 minutes, and only the first question is required.</p>
+<p lang="zh-Hans">感谢你报名首届深圳开源芯片交流会。我们正在筹备下一次活动，你的回答将帮助我们决定主题、形式、时间和语言安排。填写大约需要 3 分钟，只有第一题为必填。</p>
+<p class="event-small">Missed the talks? <a href="/news/szoss-2026-recap/">Watch them in our recap</a>. <span lang="zh-Hans">错过了演讲？<a href="/news/szoss-2026-recap/">在活动回顾中观看</a>。</span></p></div>
+<div class="registration-panel">
+{{szoss_feedback_availability}}
+<form id="szoss-feedback" action="{{szoss_feedback_action}}" method="post" data-event="szoss-2026-11-11">
+<fieldset class="fb-all" {{szoss_feedback_disabled}}><legend class="sr">SZOSS feedback / SZOSS 活动反馈</legend>
+<input type="hidden" name="event_id" value="szoss-2026-11-11"><input type="hidden" name="form" value="szoss-feedback"><input type="hidden" name="_redirect" value="{{site_url}}/events/szoss/feedback/thanks/"><input type="hidden" name="_append" value="false"><input type="hidden" name="_error" value="{{site_url}}/events/szoss/feedback/error/">
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Did you come to SZOSS on 11 November? <span lang="zh-Hans">你是否参加了 11 月 11 日的 SZOSS？</span> <span class="fb-req">Required / 必填</span></legend>
+<label class="fb-opt"><input type="radio" name="attended" required value="Yes"><span>Yes <span lang="zh-Hans">是</span></span></label>
+<label class="fb-opt"><input type="radio" name="attended" value="No"><span>No, I registered but couldn&#x27;t come <span lang="zh-Hans">没有，报名了但未能到场</span></span></label>
+</fieldset>
+<div id="fb-absent" hidden>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>What stopped you from coming? <span lang="zh-Hans">是什么原因让你未能到场？</span></legend>
+<label class="fb-opt"><input type="radio" name="reason_not_attending" value="Time or day"><span>The time or day <span lang="zh-Hans">时间或日期不合适</span></span></label>
+<label class="fb-opt"><input type="radio" name="reason_not_attending" value="Location"><span>The location <span lang="zh-Hans">地点不方便</span></span></label>
+<label class="fb-opt"><input type="radio" name="reason_not_attending" value="Forgot"><span>I forgot <span lang="zh-Hans">忘记了</span></span></label>
+<label class="fb-opt"><input type="radio" name="reason_not_attending" value="Something came up"><span>Something else came up <span lang="zh-Hans">临时有事</span></span></label>
+<label class="fb-opt"><input type="radio" name="reason_not_attending" value="Other" data-other="reason_not_attending_other"><span>Other <span lang="zh-Hans">其他</span></span></label>
+<label class="fb-other" for="reason_not_attending_other"><span class="sr">Please describe / 请说明</span><input id="reason_not_attending_other" name="reason_not_attending_other" maxlength="500" placeholder="Please describe / 请说明"></label>
+</fieldset>
+</div>
+<div id="fb-attendee">
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Overall, how was SZOSS? <span lang="zh-Hans">总体来说，你觉得这次 SZOSS 怎么样？</span><span class="fb-hint">1 = worst, 5 = best <span lang="zh-Hans">1 = 最差，5 = 最好</span></span></legend>
+<div class="fb-scale"><label class="fb-opt"><input type="radio" name="overall_rating" value="1"><span>1</span></label>
+<label class="fb-opt"><input type="radio" name="overall_rating" value="2"><span>2</span></label>
+<label class="fb-opt"><input type="radio" name="overall_rating" value="3"><span>3</span></label>
+<label class="fb-opt"><input type="radio" name="overall_rating" value="4"><span>4</span></label>
+<label class="fb-opt"><input type="radio" name="overall_rating" value="5"><span>5</span></label>
+</div>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Which parts were most useful? <span lang="zh-Hans">哪些环节对你最有帮助？</span><span class="fb-hint">Choose any <span lang="zh-Hans">可多选</span></span></legend>
+<label class="fb-opt"><input type="checkbox" name="most_useful_parts" value="Talks"><span>Talks <span lang="zh-Hans">演讲</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="most_useful_parts" value="Hardware demos"><span>Hardware demos <span lang="zh-Hans">硬件展示</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="most_useful_parts" value="Talking with people afterwards"><span>Talking with people afterwards <span lang="zh-Hans">会后交流</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="most_useful_parts" value="Other" data-other="most_useful_parts_other"><span>Other <span lang="zh-Hans">其他</span></span></label>
+<label class="fb-other" for="most_useful_parts_other"><span class="sr">Please describe / 请说明</span><input id="most_useful_parts_other" name="most_useful_parts_other" maxlength="500" placeholder="Please describe / 请说明"></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Which talk was most useful to you? <span lang="zh-Hans">哪场演讲对你最有帮助？</span></legend>
+<label class="fb-opt"><input type="radio" name="most_useful_talk" value="Tim Ansell"><span>Tim Ansell, making your own chip <span lang="zh-Hans">Tim Ansell：如何做自己的芯片</span></span></label>
+<label class="fb-opt"><input type="radio" name="most_useful_talk" value="Biwei Xie"><span>Biwei Xie, from RTL to chip <span lang="zh-Hans">解壁伟：从 RTL 到芯片</span></span></label>
+<label class="fb-opt"><input type="radio" name="most_useful_talk" value="Stephan Bokelmann"><span>Stephan Bökelmann, wire bonding <span lang="zh-Hans">Stephan Bökelmann：引线键合</span></span></label>
+<label class="fb-opt"><input type="radio" name="most_useful_talk" value="Stuart Childs"><span>Stuart Childs, getting involved <span lang="zh-Hans">Stuart Childs：如何参与开源芯片</span></span></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Did the timing work for you? <span lang="zh-Hans">活动时间安排合适吗？</span></legend>
+<label class="fb-opt"><input type="radio" name="timing" value="Wednesday 16:00-19:00 was good"><span>Wednesday 16:00 to 19:00 was good <span lang="zh-Hans">周三 16:00 至 19:00 很合适</span></span></label>
+<label class="fb-opt"><input type="radio" name="timing" value="Prefer a weekday evening"><span>I&#x27;d prefer a weekday evening <span lang="zh-Hans">更希望在工作日晚上</span></span></label>
+<label class="fb-opt"><input type="radio" name="timing" value="Prefer a weekend"><span>I&#x27;d prefer a weekend <span lang="zh-Hans">更希望在周末</span></span></label>
+<label class="fb-opt"><input type="radio" name="timing" value="Other" data-other="timing_other"><span>Other <span lang="zh-Hans">其他</span></span></label>
+<label class="fb-other" for="timing_other"><span class="sr">Please describe / 请说明</span><input id="timing_other" name="timing_other" maxlength="500" placeholder="Please describe / 请说明"></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>How did the mix of English and Chinese work for you? <span lang="zh-Hans">中英文混合的形式对你来说如何？</span></legend>
+<label class="fb-opt"><input type="radio" name="language" value="Fine as it was"><span>Fine as it was <span lang="zh-Hans">这样就很好</span></span></label>
+<label class="fb-opt"><input type="radio" name="language" value="More Chinese"><span>I&#x27;d like more Chinese <span lang="zh-Hans">希望多一些中文</span></span></label>
+<label class="fb-opt"><input type="radio" name="language" value="More English"><span>I&#x27;d like more English <span lang="zh-Hans">希望多一些英文</span></span></label>
+<label class="fb-opt"><input type="radio" name="language" value="Subtitles should have been easier to read"><span>The subtitles should have been easier to read <span lang="zh-Hans">字幕应该更容易看清</span></span></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Did SZOSS help you understand open source silicon better? <span lang="zh-Hans">SZOSS 是否帮助你更好地了解开源芯片？</span></legend>
+<label class="fb-opt"><input type="radio" name="understanding" value="Yes, a lot"><span>Yes, a lot <span lang="zh-Hans">是的，帮助很大</span></span></label>
+<label class="fb-opt"><input type="radio" name="understanding" value="Yes, a little"><span>Yes, a little <span lang="zh-Hans">有一些帮助</span></span></label>
+<label class="fb-opt"><input type="radio" name="understanding" value="Not really"><span>Not really <span lang="zh-Hans">帮助不大</span></span></label>
+<label class="fb-opt"><input type="radio" name="understanding" value="I already knew it well"><span>I already knew it well <span lang="zh-Hans">我原本就很了解</span></span></label>
+</fieldset>
+</div>
+<div id="fb-general">
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>What topics should we cover next? <span lang="zh-Hans">下次希望讨论哪些主题？</span><span class="fb-hint">Choose any <span lang="zh-Hans">可多选</span></span></legend>
+<label class="fb-opt"><input type="checkbox" name="topics" value="Open PDKs"><span>Open PDKs <span lang="zh-Hans">开源工艺设计套件（PDK）</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="ECOS and ICsprout tools"><span>ECOS and ICsprout tools <span lang="zh-Hans">ECOS 与 ICsprout 工具</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="wafer.space and Tiny Tapeout shuttles"><span>wafer.space and Tiny Tapeout shuttles <span lang="zh-Hans">wafer.space 与 Tiny Tapeout 共享流片</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="Chip-on-board and packaging"><span>Chip-on-board and packaging <span lang="zh-Hans">板上芯片（COB）与封装</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="Testing"><span>Testing <span lang="zh-Hans">芯片测试</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="RISC-V MCUs"><span>RISC-V MCUs <span lang="zh-Hans">RISC-V 微控制器</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="FPGAs"><span>FPGAs <span lang="zh-Hans">FPGA</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="Getting from chip to product"><span>Getting from chip to product <span lang="zh-Hans">从芯片到产品</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="topics" value="Other" data-other="topics_other"><span>Other <span lang="zh-Hans">其他</span></span></label>
+<label class="fb-other" for="topics_other"><span class="sr">Please describe / 请说明</span><input id="topics_other" name="topics_other" maxlength="500" placeholder="Please describe / 请说明"></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Would you be interested in other kinds of SZOSS events? <span lang="zh-Hans">你是否有兴趣参加其他形式的 SZOSS 活动？</span><span class="fb-hint">Choose any <span lang="zh-Hans">可多选</span></span></legend>
+<label class="fb-opt"><input type="checkbox" name="event_formats" value="Talks like this one"><span>Talks like this one <span lang="zh-Hans">像这次一样的演讲</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="event_formats" value="Hands-on workshops"><span>Hands-on workshops <span lang="zh-Hans">动手工作坊</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="event_formats" value="Hackathons"><span>Hackathons <span lang="zh-Hans">黑客松</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="event_formats" value="Smaller focused discussions"><span>Smaller, focused discussions <span lang="zh-Hans">小型专题讨论</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="event_formats" value="Demo nights"><span>Demo nights <span lang="zh-Hans">作品展示之夜</span></span></label>
+<label class="fb-opt"><input type="checkbox" name="event_formats" value="Other" data-other="event_formats_other"><span>Other <span lang="zh-Hans">其他</span></span></label>
+<label class="fb-other" for="event_formats_other"><span class="sr">Please describe / 请说明</span><input id="event_formats_other" name="event_formats_other" maxlength="500" placeholder="Please describe / 请说明"></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>How often should SZOSS run? <span lang="zh-Hans">SZOSS 多久举办一次比较合适？</span></legend>
+<label class="fb-opt"><input type="radio" name="frequency" value="Monthly"><span>Monthly <span lang="zh-Hans">每月一次</span></span></label>
+<label class="fb-opt"><input type="radio" name="frequency" value="Every 2 to 3 months"><span>Every 2 to 3 months <span lang="zh-Hans">每 2 至 3 个月一次</span></span></label>
+<label class="fb-opt"><input type="radio" name="frequency" value="Twice a year"><span>Twice a year <span lang="zh-Hans">每年两次</span></span></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Do you have any experience designing ASICs? <span lang="zh-Hans">你是否有设计 ASIC 的经验？</span></legend>
+<label class="fb-opt"><input type="radio" name="asic_experience" value="None yet"><span>None yet <span lang="zh-Hans">还没有</span></span></label>
+<label class="fb-opt"><input type="radio" name="asic_experience" value="Tutorials or online tools"><span>I&#x27;ve tried tutorials or online tools <span lang="zh-Hans">尝试过教程或在线工具</span></span></label>
+<label class="fb-opt"><input type="radio" name="asic_experience" value="Designed but not taped out"><span>I&#x27;ve designed a chip but not taped it out <span lang="zh-Hans">设计过芯片，但还没流片</span></span></label>
+<label class="fb-opt"><input type="radio" name="asic_experience" value="Taped out (hobby or academic)"><span>I&#x27;ve taped out a chip (hobby or academic) <span lang="zh-Hans">流片过芯片（个人或学术项目）</span></span></label>
+<label class="fb-opt"><input type="radio" name="asic_experience" value="Professional"><span>I design chips professionally <span lang="zh-Hans">我的工作就是芯片设计</span></span></label>
+</fieldset>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Would you be interested in submitting a design to a future open source silicon shuttle? <span lang="zh-Hans">你是否有兴趣在未来的开源芯片共享流片中提交设计？</span></legend>
+<label class="fb-opt"><input type="radio" name="shuttle_interest" value="Yes, would pay"><span>Yes, and I would pay <span lang="zh-Hans">有兴趣，愿意付费</span></span></label>
+<label class="fb-opt"><input type="radio" name="shuttle_interest" value="Yes, only if free"><span>Yes, but only if it&#x27;s free <span lang="zh-Hans">有兴趣，但仅限免费</span></span></label>
+<label class="fb-opt"><input type="radio" name="shuttle_interest" value="Maybe"><span>Maybe <span lang="zh-Hans">也许</span></span></label>
+<label class="fb-opt"><input type="radio" name="shuttle_interest" value="No"><span>No <span lang="zh-Hans">没有兴趣</span></span></label>
+</fieldset>
+<div class="fb-q"><label class="fb-text"><span class="fb-label"><span class="fb-num" aria-hidden="true"></span>Would you like to give a talk or show a demo? If so, what about? <span lang="zh-Hans">你是否愿意做分享或展示作品？如果愿意，主题是什么？</span></span><textarea name="talk_or_demo" rows="3" maxlength="3000"></textarea></label></div>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>How did you hear about SZOSS? <span lang="zh-Hans">你是通过什么渠道了解到 SZOSS 的？</span></legend>
+<label class="fb-opt"><input type="radio" name="heard_about" value="WeChat"><span>WeChat <span lang="zh-Hans">微信</span></span></label>
+<label class="fb-opt"><input type="radio" name="heard_about" value="Friend or colleague"><span>A friend or colleague <span lang="zh-Hans">朋友或同事</span></span></label>
+<label class="fb-opt"><input type="radio" name="heard_about" value="OuterFab website"><span>OuterFab website <span lang="zh-Hans">OuterFab 网站</span></span></label>
+<label class="fb-opt"><input type="radio" name="heard_about" value="ECOS"><span>ECOS <span lang="zh-Hans">ECOS</span></span></label>
+<label class="fb-opt"><input type="radio" name="heard_about" value="Chaihuo or Seeed"><span>Chaihuo or Seeed <span lang="zh-Hans">柴火或矽递（Seeed）</span></span></label>
+<label class="fb-opt"><input type="radio" name="heard_about" value="Other" data-other="heard_about_other"><span>Other <span lang="zh-Hans">其他</span></span></label>
+<label class="fb-other" for="heard_about_other"><span class="sr">Please describe / 请说明</span><input id="heard_about_other" name="heard_about_other" maxlength="500" placeholder="Please describe / 请说明"></label>
+</fieldset>
+<div class="fb-q"><label class="fb-text"><span class="fb-label"><span class="fb-num" aria-hidden="true"></span>Do you know a venue, university or company that might host or sponsor a future meetup? <span lang="zh-Hans">你是否知道有场地、高校或公司可能愿意承办或赞助未来的活动？</span></span><textarea name="venue_or_sponsor" rows="3" maxlength="3000"></textarea></label></div>
+<div class="fb-q"><label class="fb-text"><span class="fb-label"><span class="fb-num" aria-hidden="true"></span>Is there anything you&#x27;d like help with on your own chip or hardware project? <span lang="zh-Hans">你自己的芯片或硬件项目有什么需要帮助的地方吗？</span></span><textarea name="help_wanted" rows="3" maxlength="3000"></textarea></label></div>
+<div class="fb-q"><label class="fb-text"><span class="fb-label"><span class="fb-num" aria-hidden="true"></span>Anything else? <span lang="zh-Hans">还有其他想说的吗？</span></span><textarea name="anything_else" rows="4" maxlength="3000"></textarea></label></div>
+<fieldset class="fb-q"><legend><span class="fb-num" aria-hidden="true"></span>Your name and email (optional) <span lang="zh-Hans">你的姓名和邮箱（选填）</span><span class="fb-hint">Leave these blank to stay anonymous. If you fill them in, we may follow up about your answers. 如不填写，问卷即为匿名；如填写，我们可能会就你的回答与你联系。</span></legend>
+<label class="fb-field"><span>Name <span lang="zh-Hans">姓名</span></span><input name="name" maxlength="200" autocomplete="name"></label>
+<label class="fb-field"><span>Email <span lang="zh-Hans">邮箱</span></span><input type="email" name="email" maxlength="320" autocomplete="email"></label>
+</fieldset>
+</div>
+<div class="event-trap" aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+<p class="event-privacy">Name and email are optional; leave them blank to stay anonymous. Answers go to Outerfab through Formspark and are only used to plan future SZOSS events. <span lang="zh-Hans">姓名和邮箱为选填，不填写即为匿名。回答通过 Formspark 发送给 Outerfab，仅用于筹备今后的 SZOSS 活动。</span></p>
+<button class="btn" type="submit">Send feedback / 提交反馈</button>
+</fieldset></form>
+<div id="feedback-status" role="status" aria-live="polite" tabindex="-1"></div>
+</div></section>
+</div>
+<script src="/assets/szoss/feedback.js" defer></script>

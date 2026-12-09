@@ -22,6 +22,7 @@ SITE_URL = os.environ.get("SITE_URL", "https://outerfab.com").rstrip("/")
 FORMSPARK = os.environ.get("FORMSPARK_FORM_ID", CONF.get("formspark_id", ""))
 SZOSS_FORM = os.environ.get("SZOSS_FORMSPARK_FORM_ID", CONF.get("szoss_formspark_id", ""))
 NEWSLETTER_FORM = os.environ.get("NEWSLETTER_FORMSPARK_FORM_ID", CONF.get("newsletter_formspark_id", ""))
+SZOSS_FEEDBACK_FORM = os.environ.get("SZOSS_FEEDBACK_FORMSPARK_FORM_ID", CONF.get("szoss_feedback_formspark_id", ""))
 BEACON = os.environ.get("CF_BEACON_TOKEN", "")
 SLOTS = "--slots" in sys.argv
 STRICT = "--strict" in sys.argv
@@ -342,6 +343,9 @@ def main():
               "szoss_action": "https://submit-form.com/" + SZOSS_FORM if SZOSS_FORM else "",
               "szoss_disabled": "" if SZOSS_FORM else "disabled",
               "szoss_availability": "" if SZOSS_FORM else '<p class="event-notice">Registration opens soon. Please check back shortly.<br><span lang="zh-Hans">报名即将开放，请稍后再来查看。</span></p>',
+              "szoss_feedback_action": "https://submit-form.com/" + SZOSS_FEEDBACK_FORM if SZOSS_FEEDBACK_FORM else "",
+              "szoss_feedback_disabled": "" if SZOSS_FEEDBACK_FORM else "disabled",
+              "szoss_feedback_availability": "" if SZOSS_FEEDBACK_FORM else '<p class="event-notice">The feedback form is not open yet. Please check back shortly.<br><span lang="zh-Hans">反馈问卷尚未开放，请稍后再来查看。</span></p>',
               "newsletter_action": "https://submit-form.com/" + NEWSLETTER_FORM if NEWSLETTER_FORM else "",
               "newsletter_disabled": "" if NEWSLETTER_FORM else "disabled",
               "newsletter_availability": "" if NEWSLETTER_FORM else "Signup is not available yet. Please try again later.",
@@ -415,6 +419,8 @@ def main():
             header = common["event_header"]
             if path != "/events/szoss/":
                 header = header.replace('href="#', 'href="/events/szoss/#')
+            if path.startswith("/events/szoss/feedback/"):
+                header = re.sub(r'<nav aria-label="Event">.*?</nav>', '<nav aria-label="Event"><a href="/news/szoss-2026-recap/">Recap and talks <span lang="zh-Hans">活动回顾</span></a></nav>', header, flags=re.S)
         page = fill(layout, dict(
             common, robots=("noindex,nofollow" if NOINDEX else "noindex,follow" if noindex else "index,follow,max-image-preview:large"),
             title=html.escape(meta["title"]), description=html.escape(meta["description"]), canonical=canonical,
