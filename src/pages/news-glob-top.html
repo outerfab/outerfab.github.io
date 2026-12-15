@@ -1,0 +1,68 @@
+---
+title: Glob-top, the epoxy that decides what happens next | Outerfab
+name: Glob-top, the drop of epoxy that decides what happens next
+description: What glob-top is, how a COB house applies it in five steps, which dam, height and cure values we recommend, and when a printed cap is better.
+path: /news/glob-top-epoxy/
+published: 2026-12-15
+updated: 2026-12-15
+theme: light
+type: article
+schema: techarticle
+---
+<section class="art" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="prose">
+      <p class="small"><time datetime="2026-12-15">15 December 2026</time> <span aria-hidden="true">·</span> Stephan Bökelmann, CTO and co-founder of Outerfab</p>
+      <h1 id="h1">Glob-top: the drop of epoxy that decides what happens next</h1>
+      <p class="answer">A bond wire is a third of a human hair thick and sticks out of your chip in a small arc. The last thing a chip-on-board house does before shipping is cover it with a drop of black epoxy. This article is about that drop.</p>
+      <p>It is written for the chip designer who can produce a GDS but has never wondered what comes after the fab. If you do not know yet how a bond is made, read <a href="https://maxclerkwell.tech/posts/wire-bonding-gold-ball-aluminium-wedge-december-2026/">how a wire bond is made</a> first. Here we start where that article stopped: the wires are on.</p>
+
+      <h2 id="what">What glob-top does</h2>
+      <p>Bare silicon and bare wires are fragile. A fingertip, a screwdriver or a bit of dust is enough to tear a bond off. Glob-top is a blob of epoxy over die and wires. It gives mechanical protection, keeps out moisture and light, and makes the board something you can handle.</p>
+
+      <h2 id="how">How it is done</h2>
+      <p>The order is always the same.</p>
+      <figure class="stepflow">
+        <ol aria-label="The five steps of glob-top, in order">
+          <li><span class="n">1</span><strong>Bond</strong><span>All wires are on and checked.</span></li>
+          <li class="glob"><span class="n">2</span><strong>Dam</strong><span>A ring of thick epoxy holds the liquid in.</span></li>
+          <li class="glob"><span class="n">3</span><strong>Fill</strong><span>Thin epoxy covers the wires.</span></li>
+          <li class="glob"><span class="n">4</span><strong>Cure</strong><span>The oven hardens the epoxy.</span></li>
+          <li><span class="n">5</span><strong>Test</strong><span>Every net is checked for opens and shorts.</span></li>
+        </ol>
+        <figcaption>The glob-top steps are marked in orange. Bonding comes before them, testing after.</figcaption>
+      </figure>
+
+      <h2 id="recommendation">Our recommendation</h2>
+      <p>Treat these as a starting point, and tell us if your design needs something else:</p>
+      <ul>
+        <li>Leave <strong>0.5 mm</strong> of clear board between the outermost bond pad and anything that is not part of the die.</li>
+        <li>Plan for a finished glob <strong>0.5 to 1 mm</strong> tall, with the wire loops fully covered.</li>
+        <li>Expect a cure of about <strong>1 to 2 hours at 120 to 150 °C</strong>.</li>
+        <li>Keep tall parts and connectors <strong>at least 2 mm</strong> away from the dam.</li>
+      </ul>
+
+      <h2 id="house">What your COB house has in mind</h2>
+      <p>The person who dispenses your glob thinks in three constraints: where the dam goes, how far the epoxy will creep, and whether the glob can be removed. Ask about all three early, and the quotation will not change later.</p>
+
+      <h2 id="not">When not to use it</h2>
+      <p>Glob-top is not always right. On prototype chips I have sometimes removed bonds again to change something. Once the epoxy is hard, that is hardly possible. If you expect to touch the wires, say so before the glob goes on.</p>
+      <p>A 3D-printed cap placed over the die is an alternative. It protects against touch, adds no material to the die, and can be lifted off again.</p>
+
+      <h2 id="anecdote">An anecdote to finish</h2>
+      <p>I work with MuPix detectors, where the epoxy has a cost. The glob adds material in the path of the particles and so increases the material budget, and it adds multiple scattering. For a sensor that should see the particle and not its surroundings, that is exactly what you do not want. For a normal prototype board it never matters.</p>
+
+      <h2 id="next">What to do next</h2>
+      <p>Planning to bond a chip? Send us the die and pad map through the <a href="https://cob.outerfab.com/">COB request form</a>, and we will tell you what we would do.</p>
+      <div class="btn-row"><a class="btn" href="https://cob.outerfab.com/">Request a chip-on-board quote</a></div>
+
+      <div class="article-foot">
+        <ul class="related">
+          <li>Service: <a href="/services/chip-on-board/">Chip-on-board bonding</a></li>
+          <li>Related: <a href="/resources/pcb-design-for-cob/">PCB design for chip-on-board</a></li>
+          <li>Terms: <a href="/resources/glossary/">Glossary</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

@@ -399,6 +399,7 @@ th[scope="row"]{font-family:var(--sans);font-weight:500;font-size:.98rem;letter-
 .news-list{padding-top:0;padding-bottom:64px;border-top:0}
 .news-entry{display:grid;grid-template-columns:180px minmax(0,1fr);gap:40px;border-top:1px solid var(--hair);padding-top:32px;max-width:960px}
 .news-entry>img{display:block;width:160px;height:auto;margin-top:4px}
+.news-entry.news-entry-text{grid-template-columns:minmax(0,1fr)}
 .news-entry h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin:0 0 12px;text-transform:none;max-width:34ch}
 .news-entry p{max-width:64ch;margin:0 0 16px}
 .news-entry .news-meta{color:var(--steel);font-size:.9rem;margin-bottom:16px}
@@ -442,3 +443,13 @@ th[scope="row"]{font-family:var(--sans);font-weight:500;font-size:.98rem;letter-
 }
 .szoss-recap-channel{margin-top:var(--s5)}
 .szoss-recap-section h2 [lang=zh-Hans]{display:block;margin-top:var(--s1);font-size:.6em;color:var(--text-dim)}
+.stepflow{margin:var(--s5) 0;max-width:none}
+.stepflow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s5)}
+.stepflow li{position:relative;display:flex;flex-direction:column;gap:var(--s2);padding:var(--s3);border:1px solid var(--hair-light);border-radius:6px;background:#fff;font-size:.85rem;line-height:1.35;margin:0}
+.stepflow li+li{margin-top:0}
+.stepflow li.glob{border-color:var(--orange);box-shadow:inset 0 3px 0 var(--orange)}
+.stepflow li strong{font-family:var(--mono);font-size:.95rem}
+.stepflow .n{font-family:var(--mono);font-size:.75rem;color:var(--steel-dark)}
+.stepflow li+li::before{content:"\2192";position:absolute;left:calc(-1 * var(--s5));top:50%;width:var(--s5);text-align:center;transform:translateY(-50%);color:var(--steel-dark);font-family:var(--mono)}
+.stepflow figcaption{margin-top:var(--s3);font-size:.85rem;color:var(--steel-dark)}
+@media(max-width:700px){.stepflow ol{grid-template-columns:1fr;gap:var(--s5)}.stepflow li+li::before{content:"\2193";left:0;right:0;top:calc(-1 * var(--s5));width:auto;height:var(--s5);line-height:var(--s5);transform:none}}
